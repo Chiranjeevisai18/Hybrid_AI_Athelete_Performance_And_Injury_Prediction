@@ -12,9 +12,11 @@ from sklearn.model_selection import train_test_split, GridSearchCV
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix, roc_auc_score
 from sklearn.preprocessing import StandardScaler
 from datetime import datetime
+# Load Gemini API Key from environment variable
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
 # --- GEMINI API Setup ---
-GEMINI_API_KEY = 'AIzaSyB51A6zY2KtcENceFxS0s2pXBE-dmN7Gko'
+
 
 def ask_gemini(prompt):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={GEMINI_API_KEY}"
